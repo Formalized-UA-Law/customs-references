@@ -1,0 +1,6 @@
+name = "customsReferences"
+version = "0.1.0"
+defaultTargets = ["CustomsReferences"]
+
+[[lean_lib]]
+name = "CustomsReferences"
